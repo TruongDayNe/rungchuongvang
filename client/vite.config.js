@@ -9,7 +9,7 @@ export default defineConfig({
   ],
   server: {
     allowedHosts: [
-      'desktop-77otlfi.local', 'rungchuongvang.local'
+      'desktop-77otlfi.local', 'rung-chuong-vang.local'
     ],  
     host: true, // Để mở port cho LAN
     port: 80
